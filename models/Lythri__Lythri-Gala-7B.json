@@ -1,0 +1,87 @@
+{
+  "model_id": "Lythri/Lythri-Gala-7B",
+  "composite": 51.42,
+  "rank_percentile": null,
+  "extended": {
+    "context_window": 0,
+    "vram_tier": 65,
+    "license_score": 0,
+    "finetune_friendly": 30,
+    "multilingual": 20,
+    "safety_score": 40,
+    "update_velocity": 20,
+    "inference_coverage": 10,
+    "community_momentum": 70,
+    "hub_completeness": 0
+  },
+  "extended_composite": 25.5,
+  "breakdown": {
+    "benchmarks": 45.17,
+    "efficiency": 40.26,
+    "community": 27.86,
+    "recency": 100.0,
+    "reproducibility": 30.0
+  },
+  "tier": "D",
+  "computed_at": "2026-12-06T11:31:52.517743",
+  "details": {
+    "benchmark_details": {
+      "score": 45.17,
+      "benchmarks_found": [
+        "gpqa",
+        "gsm8k"
+      ],
+      "benchmarks_missing": [
+        "mmlu-pro",
+        "hle",
+        "humaneval",
+        "bbh",
+        "ifeval",
+        "musr",
+        "math",
+        "arc",
+        "hellaswag",
+        "truthfulqa",
+        "winogrande"
+      ],
+      "details": {
+        "gpqa": 34.85,
+        "gsm8k": 65.81
+      }
+    },
+    "diversity_details": {
+      "count": 3,
+      "datasets": [
+        "liquidai/ifstruct-v1.0",
+        "gpqa",
+        "gsm8k"
+      ],
+      "diversity_bonus": 10.0
+    },
+    "freshness_label": "Just Released"
+  },
+  "confidence": "low",
+  "coverage": {
+    "total_benchmarks": 13,
+    "found_benchmarks": 2,
+    "missing_benchmarks": [
+      "mmlu-pro",
+      "hle",
+      "humaneval",
+      "bbh",
+      "ifeval",
+      "musr",
+      "math",
+      "arc",
+      "hellaswag",
+      "truthfulqa",
+      "winogrande"
+    ],
+    "coverage_percent": 15.4,
+    "confidence": "low"
+  },
+  "rank": 5,
+  "badge_url": "https://rankmodel.github.io/badges/Lythri/Lythri-Gala-7B/score.svg",
+  "shields_url": "https://rankmodel.github.io/badges/Lythri/Lythri-Gala-7B/shields.json",
+  "dna_url": "https://rankmodel.github.io/dna/Lythri/Lythri-Gala-7B.svg"
+}
