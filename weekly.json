@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-07T12:47:10.659478Z",
-  "date": "December 07, 2026",
+  "generated_at": "2026-12-08T14:01:31.838404Z",
+  "date": "December 08, 2026",
   "top10": [
     {
       "rank": 1,
-      "model_id": "rpg67/vqbit-m8-pro",
-      "composite": 87.5,
-      "tier": "A"
-    },
-    {
-      "rank": 2,
-      "model_id": "rpg67/vqbit-m8-s4",
-      "composite": 87.5,
-      "tier": "A"
-    },
-    {
-      "rank": 3,
-      "model_id": "Affine-Earth/vqbit-m8-s4",
-      "composite": 80.99,
-      "tier": "A"
-    },
-    {
-      "rank": 4,
-      "model_id": "Affine-Earth/vqbit-m8-pro",
-      "composite": 80.99,
-      "tier": "A"
-    },
-    {
-      "rank": 5,
       "model_id": "cortex-ai-nova/NOVA-Tendo-5.5",
       "composite": 69.23,
       "tier": "C"
     },
     {
-      "rank": 6,
+      "rank": 2,
       "model_id": "Lythri/Lythri-Gala-7B",
       "composite": 51.42,
       "tier": "D"
     },
     {
-      "rank": 7,
+      "rank": 3,
       "model_id": "kindlingai/Kimi-K3.1-Pro-exlr8-k1p5",
       "composite": 20.75,
       "tier": "D"
     },
     {
-      "rank": 8,
+      "rank": 4,
       "model_id": "voodooquant/Eval-ji-farthing-Inkling-2-Mini-ik-llama-GGUF",
       "composite": 19.78,
       "tier": "D"
     },
     {
-      "rank": 9,
+      "rank": 5,
       "model_id": "voodooquant/Eval-ISTA-DASLab-Inkling-2-Mini-GSQ-RCO-GGUF",
       "composite": 19.63,
       "tier": "D"
     },
     {
-      "rank": 10,
+      "rank": 6,
       "model_id": "mudler/Flint-v1.1-abliterated-APEX-GGUF",
       "composite": 19.62,
+      "tier": "D"
+    },
+    {
+      "rank": 7,
+      "model_id": "Cudecnik/Qwen3.8-Flash-Next-steering-matrix",
+      "composite": 19.58,
+      "tier": "D"
+    },
+    {
+      "rank": 8,
+      "model_id": "huawei-csl/Qwen4-35B-A3B-MACaQ-R-GGUF",
+      "composite": 19.56,
+      "tier": "D"
+    },
+    {
+      "rank": 9,
+      "model_id": "YourHighnessLA/L0xRE-v2-Inkling-Mini-2-Low",
+      "composite": 19.54,
+      "tier": "D"
+    },
+    {
+      "rank": 10,
+      "model_id": "alesha-pro/Qwen4-35B-A3B-Uncensored-GGUF",
+      "composite": 19.54,
       "tier": "D"
     }
   ],
@@ -70,7 +70,7 @@
       "tier": "D",
       "trend_score": 59.5,
       "reason": "100/100 freshness",
-      "rank": 7
+      "rank": 3
     },
     {
       "model_id": "huawei-csl/Qwen4-35B-A3B-MACaQ-R-GGUF",
@@ -78,7 +78,7 @@
       "tier": "D",
       "trend_score": 59.3,
       "reason": "100/100 freshness",
-      "rank": 12
+      "rank": 8
     },
     {
       "model_id": "alesha-pro/Qwen4-35B-A3B-Uncensored-GGUF",
@@ -86,7 +86,7 @@
       "tier": "D",
       "trend_score": 59.2,
       "reason": "100/100 freshness",
-      "rank": 14
+      "rank": 10
     },
     {
       "model_id": "Cudecnik/Qwen4-35B-A3B-steering-matrix",
@@ -94,7 +94,7 @@
       "tier": "D",
       "trend_score": 57.2,
       "reason": "100/100 freshness",
-      "rank": 23
+      "rank": 19
     },
     {
       "model_id": "barozp/Qwen4-29B-A3B-Pruned-GGUF",
@@ -102,9 +102,9 @@
       "tier": "D",
       "trend_score": 57.0,
       "reason": "100/100 freshness",
-      "rank": 25
+      "rank": 21
     }
   ],
-  "efficiency_king": "rpg67/vqbit-m8-pro",
-  "newcomer": "rpg67/vqbit-m8-pro"
+  "efficiency_king": "kindlingai/Kimi-K3.1-Pro-exlr8-k1p5",
+  "newcomer": "cortex-ai-nova/NOVA-Tendo-5.5"
 }
