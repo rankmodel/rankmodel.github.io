@@ -1,0 +1,88 @@
+{
+  "model_id": "kddftefr/ketmi350m_turkish",
+  "composite": 37.72,
+  "rank_percentile": null,
+  "extended": {
+    "context_window": 0,
+    "vram_tier": 100,
+    "license_score": 0,
+    "finetune_friendly": 30,
+    "multilingual": 20,
+    "safety_score": 40,
+    "update_velocity": 20,
+    "inference_coverage": 10,
+    "community_momentum": 40,
+    "hub_completeness": 0
+  },
+  "extended_composite": 26.0,
+  "breakdown": {
+    "benchmarks": 25.32,
+    "efficiency": 99.79,
+    "community": 0.0,
+    "recency": 100.0,
+    "reproducibility": 30.0
+  },
+  "tier": "D",
+  "computed_at": "2026-12-09T15:59:06.199926",
+  "details": {
+    "benchmark_details": {
+      "score": 25.325,
+      "benchmarks_found": [
+        "gpqa",
+        "mmlu-pro"
+      ],
+      "benchmarks_missing": [
+        "hle",
+        "gsm8k",
+        "humaneval",
+        "bbh",
+        "ifeval",
+        "musr",
+        "math",
+        "arc",
+        "hellaswag",
+        "truthfulqa",
+        "winogrande"
+      ],
+      "details": {
+        "gpqa": 30.64,
+        "mmlu-pro": 20.01
+      }
+    },
+    "diversity_details": {
+      "count": 4,
+      "datasets": [
+        "liquidai/ifstruct-v1.0",
+        "mmlu-pro",
+        "gpqa",
+        "allenai/ifbench_test"
+      ],
+      "diversity_bonus": 10.0
+    },
+    "freshness_label": "Just Released"
+  },
+  "confidence": "low",
+  "coverage": {
+    "total_benchmarks": 13,
+    "found_benchmarks": 2,
+    "missing_benchmarks": [
+      "hle",
+      "gsm8k",
+      "humaneval",
+      "bbh",
+      "ifeval",
+      "musr",
+      "math",
+      "arc",
+      "hellaswag",
+      "truthfulqa",
+      "winogrande"
+    ],
+    "coverage_percent": 15.4,
+    "confidence": "low"
+  },
+  "rank": 4,
+  "badge_url": "https://rankmodel.github.io/badges/kddftefr/ketmi350m_turkish/score.svg",
+  "shields_url": "https://rankmodel.github.io/badges/kddftefr/ketmi350m_turkish/shields.json",
+  "dna_url": "https://rankmodel.github.io/dna/kddftefr/ketmi350m_turkish.svg"
+}
