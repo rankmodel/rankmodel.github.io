@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T19:06:40.120758Z",
-  "date": "December 11, 2026",
+  "generated_at": "2026-12-12T17:51:48.548377Z",
+  "date": "December 12, 2026",
   "top10": [
     {
       "rank": 1,
@@ -28,49 +28,57 @@
     },
     {
       "rank": 5,
+      "model_id": "master-is-six/MiniCPM5-15B-A2.5B-Uncensored-Abliterated-GGUF",
+      "composite": 68.25,
+      "tier": "C"
+    },
+    {
+      "rank": 6,
       "model_id": "xxvoidsxx/LFM3-1.7B",
       "composite": 64.03,
       "tier": "C"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "model_id": "rav3ndust/LFM3-1.7B",
       "composite": 64.03,
       "tier": "C"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "model_id": "kddftefr/ketmi350m_turkish",
       "composite": 37.72,
       "tier": "D"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "model_id": "ITLL/LFM2.5-230M",
       "composite": 37.16,
       "tier": "D"
     },
     {
-      "rank": 9,
-      "model_id": "ultra-labs/Ultra-360M-Instruct-MLX",
-      "composite": 20.32,
-      "tier": "D"
-    },
-    {
       "rank": 10,
-      "model_id": "bartowski/specter3-large-GGUF",
-      "composite": 19.89,
+      "model_id": "AtomicChat/Inkling-2-Mini-Base-GGUF",
+      "composite": 21.07,
       "tier": "D"
     }
   ],
   "trending": [
+    {
+      "model_id": "AtomicChat/Inkling-2-Mini-Base-GGUF",
+      "composite": 21.07,
+      "tier": "D",
+      "trend_score": 61.4,
+      "reason": "100/100 freshness",
+      "rank": 10
+    },
     {
       "model_id": "ultra-labs/Ultra-360M-Instruct-MLX",
       "composite": 20.32,
       "tier": "D",
       "trend_score": 56.9,
       "reason": "100/100 freshness",
-      "rank": 9
+      "rank": 11
     },
     {
       "model_id": "ngquocvinh/Nanbeige4.3-3B-GGUF",
@@ -78,7 +86,7 @@
       "tier": "D",
       "trend_score": 56.6,
       "reason": "100/100 freshness",
-      "rank": 21
+      "rank": 25
     }
   ],
   "efficiency_king": "ITLL/LFM2.5-230M",
