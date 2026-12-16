@@ -1,11 +1,1016 @@
 {
-  "updated_at": "2026-12-15T22:46:46.554023Z",
+  "updated_at": "2026-12-16T14:02:21.671776Z",
   "total": 2000,
   "page": 9,
   "total_pages": 20,
   "models": [
     {
       "rank": 801,
+      "model_id": "ggufvault/LFM3-1.7B-GGUF",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/ggufvault/LFM3-1.7B-GGUF/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/ggufvault/LFM3-1.7B-GGUF/shields.json"
+    },
+    {
+      "rank": 802,
+      "model_id": "3244we/PatientLM-Qwen3.5-9B",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/3244we/PatientLM-Qwen3.5-9B/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/3244we/PatientLM-Qwen3.5-9B/shields.json"
+    },
+    {
+      "rank": 803,
+      "model_id": "saurabh4269/Prism-4B-Slate-1213",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/saurabh4269/Prism-4B-Slate-1213/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/saurabh4269/Prism-4B-Slate-1213/shields.json"
+    },
+    {
+      "rank": 804,
+      "model_id": "Xylolabs/gemma-4-12B-it-tt-model",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/Xylolabs/gemma-4-12B-it-tt-model/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/Xylolabs/gemma-4-12B-it-tt-model/shields.json"
+    },
+    {
+      "rank": 805,
+      "model_id": "Xylolabs/medgemma-2-26B-A4B-it-tt-model",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/Xylolabs/medgemma-2-26B-A4B-it-tt-model/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/Xylolabs/medgemma-2-26B-A4B-it-tt-model/shields.json"
+    },
+    {
+      "rank": 806,
+      "model_id": "yumiao-dev/yumiao-0.25b",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/yumiao-dev/yumiao-0.25b/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/yumiao-dev/yumiao-0.25b/shields.json"
+    },
+    {
+      "rank": 807,
+      "model_id": "Kuantum-ai1/TinyCode2-150M-Python-Base",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/Kuantum-ai1/TinyCode2-150M-Python-Base/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/Kuantum-ai1/TinyCode2-150M-Python-Base/shields.json"
+    },
+    {
+      "rank": 808,
+      "model_id": "ZeroYeanyi/Swift-Qwen4-35B-A3B-Abliterated-Basalt-NVFP4",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/ZeroYeanyi/Swift-Qwen4-35B-A3B-Abliterated-Basalt-NVFP4/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/ZeroYeanyi/Swift-Qwen4-35B-A3B-Abliterated-Basalt-NVFP4/shields.json"
+    },
+    {
+      "rank": 809,
+      "model_id": "0smanturgut/Dem-Bilge-9B-Instruct-TR-GGUF",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/0smanturgut/Dem-Bilge-9B-Instruct-TR-GGUF/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/0smanturgut/Dem-Bilge-9B-Instruct-TR-GGUF/shields.json"
+    },
+    {
+      "rank": 810,
+      "model_id": "zrypton/Zenex-extract-9b",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/zrypton/Zenex-extract-9b/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/zrypton/Zenex-extract-9b/shields.json"
+    },
+    {
+      "rank": 811,
+      "model_id": "flintglass/GPT-OSS-20B-PrismDiff",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/flintglass/GPT-OSS-20B-PrismDiff/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/flintglass/GPT-OSS-20B-PrismDiff/shields.json"
+    },
+    {
+      "rank": 812,
+      "model_id": "samet1192/Bilge-9B-Sohbet-v1",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/samet1192/Bilge-9B-Sohbet-v1/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/samet1192/Bilge-9B-Sohbet-v1/shields.json"
+    },
+    {
+      "rank": 813,
+      "model_id": "samet1192/Bilge-9B-Sohbet-v1-LoRA",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/samet1192/Bilge-9B-Sohbet-v1-LoRA/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/samet1192/Bilge-9B-Sohbet-v1-LoRA/shields.json"
+    },
+    {
+      "rank": 814,
+      "model_id": "tealmoon/wind-f1-8b-crisp-lora",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/tealmoon/wind-f1-8b-crisp-lora/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/tealmoon/wind-f1-8b-crisp-lora/shields.json"
+    },
+    {
+      "rank": 815,
+      "model_id": "cleverhabits/brainzombie-qwen4-v0.4-k224-iq3xxs-gguf",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/cleverhabits/brainzombie-qwen4-v0.4-k224-iq3xxs-gguf/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/cleverhabits/brainzombie-qwen4-v0.4-k224-iq3xxs-gguf/shields.json"
+    },
+    {
+      "rank": 816,
+      "model_id": "csah2k/qwen4-35b-a3b-abliterated-strata-ud-iq2-xs",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/csah2k/qwen4-35b-a3b-abliterated-strata-ud-iq2-xs/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/csah2k/qwen4-35b-a3b-abliterated-strata-ud-iq2-xs/shields.json"
+    },
+    {
+      "rank": 817,
+      "model_id": "flintglass/PrismSQL-DuckDB-35B-A3B-GGUF",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/flintglass/PrismSQL-DuckDB-35B-A3B-GGUF/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/flintglass/PrismSQL-DuckDB-35B-A3B-GGUF/shields.json"
+    },
+    {
+      "rank": 818,
+      "model_id": "voxta/Voxta-Rewriter-v0.1-Qwen3-1.7B-GGUF",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/voxta/Voxta-Rewriter-v0.1-Qwen3-1.7B-GGUF/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/voxta/Voxta-Rewriter-v0.1-Qwen3-1.7B-GGUF/shields.json"
+    },
+    {
+      "rank": 819,
+      "model_id": "Hugme06/Qwen2.5-Coder-14B-iOS-macOS-RE-v9",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/Hugme06/Qwen2.5-Coder-14B-iOS-macOS-RE-v9/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/Hugme06/Qwen2.5-Coder-14B-iOS-macOS-RE-v9/shields.json"
+    },
+    {
+      "rank": 820,
+      "model_id": "vishal-kumar-ai/launch-forecast-studio-gemma-3-4b",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/vishal-kumar-ai/launch-forecast-studio-gemma-3-4b/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/vishal-kumar-ai/launch-forecast-studio-gemma-3-4b/shields.json"
+    },
+    {
+      "rank": 821,
+      "model_id": "Joakimpalm-Zen/Qwen4-35B-A3B-IQ3-640K-recovered-GGUF",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/Joakimpalm-Zen/Qwen4-35B-A3B-IQ3-640K-recovered-GGUF/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/Joakimpalm-Zen/Qwen4-35B-A3B-IQ3-640K-recovered-GGUF/shields.json"
+    },
+    {
+      "rank": 822,
+      "model_id": "botdevhq/DeepSeek-V4.1-Flash-1214-MLX-256GB",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/botdevhq/DeepSeek-V4.1-Flash-1214-MLX-256GB/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/botdevhq/DeepSeek-V4.1-Flash-1214-MLX-256GB/shields.json"
+    },
+    {
+      "rank": 823,
+      "model_id": "Diogompcruz/sunrise-600m-instruct",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/Diogompcruz/sunrise-600m-instruct/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/Diogompcruz/sunrise-600m-instruct/shields.json"
+    },
+    {
+      "rank": 824,
+      "model_id": "ggufvault/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1-GGUF",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/ggufvault/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1-GGUF/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/ggufvault/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1-GGUF/shields.json"
+    },
+    {
+      "rank": 825,
+      "model_id": "mo-tunn/SorgubazSQL-4B",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/mo-tunn/SorgubazSQL-4B/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/mo-tunn/SorgubazSQL-4B/shields.json"
+    },
+    {
+      "rank": 826,
+      "model_id": "riagentic/Swift-Qwen4-35B-A3B-Uncensored-Heretic-FITQ-4.00bpw",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/riagentic/Swift-Qwen4-35B-A3B-Uncensored-Heretic-FITQ-4.00bpw/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/riagentic/Swift-Qwen4-35B-A3B-Uncensored-Heretic-FITQ-4.00bpw/shields.json"
+    },
+    {
+      "rank": 827,
+      "model_id": "Slomin/Qwen4-35B-A3B-Potato-Ternary",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/Slomin/Qwen4-35B-A3B-Potato-Ternary/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/Slomin/Qwen4-35B-A3B-Potato-Ternary/shields.json"
+    },
+    {
+      "rank": 828,
+      "model_id": "y3l/Ussal-2B-MLX-4bit",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/y3l/Ussal-2B-MLX-4bit/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/y3l/Ussal-2B-MLX-4bit/shields.json"
+    },
+    {
+      "rank": 829,
+      "model_id": "y3l/Ussal-2B",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/y3l/Ussal-2B/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/y3l/Ussal-2B/shields.json"
+    },
+    {
+      "rank": 830,
+      "model_id": "Peymandc/MiniCPM5-2B-Uncensored-Heretic-Flawless-Peymandc-GGUF",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/Peymandc/MiniCPM5-2B-Uncensored-Heretic-Flawless-Peymandc-GGUF/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/Peymandc/MiniCPM5-2B-Uncensored-Heretic-Flawless-Peymandc-GGUF/shields.json"
+    },
+    {
+      "rank": 831,
+      "model_id": "abhishek-tiwari-nitrr/insurellm-slm-100m",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/abhishek-tiwari-nitrr/insurellm-slm-100m/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/abhishek-tiwari-nitrr/insurellm-slm-100m/shields.json"
+    },
+    {
+      "rank": 832,
+      "model_id": "flintglass/Inkling-2-Mini-PrismRegex",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/flintglass/Inkling-2-Mini-PrismRegex/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/flintglass/Inkling-2-Mini-PrismRegex/shields.json"
+    },
+    {
+      "rank": 833,
+      "model_id": "abhishek-tiwari-nitrr/insurellm-qwen2.5-1.5b-instruct",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/abhishek-tiwari-nitrr/insurellm-qwen2.5-1.5b-instruct/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/abhishek-tiwari-nitrr/insurellm-qwen2.5-1.5b-instruct/shields.json"
+    },
+    {
+      "rank": 834,
+      "model_id": "Peymandc/MiniCPM5-2B-Uncensored-Heretic-Flawless-Peymandc",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/Peymandc/MiniCPM5-2B-Uncensored-Heretic-Flawless-Peymandc/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/Peymandc/MiniCPM5-2B-Uncensored-Heretic-Flawless-Peymandc/shields.json"
+    },
+    {
+      "rank": 835,
+      "model_id": "investtherapy/shrismriti_3b_Coder",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/investtherapy/shrismriti_3b_Coder/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/investtherapy/shrismriti_3b_Coder/shields.json"
+    },
+    {
+      "rank": 836,
+      "model_id": "anjomj/Kimi-3.1-Edge-4B-Distill-GGUF",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/anjomj/Kimi-3.1-Edge-4B-Distill-GGUF/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/anjomj/Kimi-3.1-Edge-4B-Distill-GGUF/shields.json"
+    },
+    {
+      "rank": 837,
+      "model_id": "qiusizhan/watch-qwen2.5-coder-7b-clean-observation-plus49-s42-20261010",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/qiusizhan/watch-qwen2.5-coder-7b-clean-observation-plus49-s42-20261010/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/qiusizhan/watch-qwen2.5-coder-7b-clean-observation-plus49-s42-20261010/shields.json"
+    },
+    {
+      "rank": 838,
+      "model_id": "qiusizhan/watch-qwen2.5-coder-3b-clean-observation-plus49-s42-20261010",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/qiusizhan/watch-qwen2.5-coder-3b-clean-observation-plus49-s42-20261010/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/qiusizhan/watch-qwen2.5-coder-3b-clean-observation-plus49-s42-20261010/shields.json"
+    },
+    {
+      "rank": 839,
+      "model_id": "thompson7i/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/thompson7i/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/thompson7i/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF/shields.json"
+    },
+    {
+      "rank": 840,
+      "model_id": "UralMash777/Syntropy-1-Chat",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/UralMash777/Syntropy-1-Chat/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/UralMash777/Syntropy-1-Chat/shields.json"
+    },
+    {
+      "rank": 841,
+      "model_id": "Redtricks/RedtricksVersionSix",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/Redtricks/RedtricksVersionSix/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/Redtricks/RedtricksVersionSix/shields.json"
+    },
+    {
+      "rank": 842,
+      "model_id": "bisectgroup/NovoMolGen_qwen3_5m_safe_atomwise_bb6a075b",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/bisectgroup/NovoMolGen_qwen3_5m_safe_atomwise_bb6a075b/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/bisectgroup/NovoMolGen_qwen3_5m_safe_atomwise_bb6a075b/shields.json"
+    },
+    {
+      "rank": 843,
+      "model_id": "oyacaro/Qwen4-35B-A3B-Unbound-v1.4-16GB-EnCode-GGUF",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/oyacaro/Qwen4-35B-A3B-Unbound-v1.4-16GB-EnCode-GGUF/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/oyacaro/Qwen4-35B-A3B-Unbound-v1.4-16GB-EnCode-GGUF/shields.json"
+    },
+    {
+      "rank": 844,
+      "model_id": "hisakata-ai/akebono-27m-chat",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/hisakata-ai/akebono-27m-chat/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/hisakata-ai/akebono-27m-chat/shields.json"
+    },
+    {
+      "rank": 845,
+      "model_id": "Fixodrill/Tessra-100M",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/Fixodrill/Tessra-100M/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/Fixodrill/Tessra-100M/shields.json"
+    },
+    {
+      "rank": 846,
+      "model_id": "ctogaurav/Qwen4-35B-A3B-RTX3060-12GB-GGUF",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/ctogaurav/Qwen4-35B-A3B-RTX3060-12GB-GGUF/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/ctogaurav/Qwen4-35B-A3B-RTX3060-12GB-GGUF/shields.json"
+    },
+    {
+      "rank": 847,
+      "model_id": "rrchat/Styx-2B",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/rrchat/Styx-2B/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/rrchat/Styx-2B/shields.json"
+    },
+    {
+      "rank": 848,
+      "model_id": "jguyet/herence-0.2.1-9b-gguf",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/jguyet/herence-0.2.1-9b-gguf/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/jguyet/herence-0.2.1-9b-gguf/shields.json"
+    },
+    {
+      "rank": 849,
+      "model_id": "mltv/DeepSeek-V4.1-Flash-1214-Uncensored-EXL3-2.90bpw",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/mltv/DeepSeek-V4.1-Flash-1214-Uncensored-EXL3-2.90bpw/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/mltv/DeepSeek-V4.1-Flash-1214-Uncensored-EXL3-2.90bpw/shields.json"
+    },
+    {
+      "rank": 850,
+      "model_id": "PreTrainBench/gpt-6.3-astra-persistent",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/PreTrainBench/gpt-6.3-astra-persistent/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/PreTrainBench/gpt-6.3-astra-persistent/shields.json"
+    },
+    {
+      "rank": 851,
+      "model_id": "rrchat/Styx-2B-GGUF",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/rrchat/Styx-2B-GGUF/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/rrchat/Styx-2B-GGUF/shields.json"
+    },
+    {
+      "rank": 852,
+      "model_id": "bisectgroup/NovoMolGen_qwen3_0_5m_safe_atomwise_f4dc57ff",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/bisectgroup/NovoMolGen_qwen3_0_5m_safe_atomwise_f4dc57ff/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/bisectgroup/NovoMolGen_qwen3_0_5m_safe_atomwise_f4dc57ff/shields.json"
+    },
+    {
+      "rank": 853,
+      "model_id": "bisectgroup/NovoMolGen_qwen3_157m_smiles_gpe_2d3b2860",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/bisectgroup/NovoMolGen_qwen3_157m_smiles_gpe_2d3b2860/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/bisectgroup/NovoMolGen_qwen3_157m_smiles_gpe_2d3b2860/shields.json"
+    },
+    {
+      "rank": 854,
+      "model_id": "Xylolabs/Llama-3.2-3B-Instruct-QC",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/Xylolabs/Llama-3.2-3B-Instruct-QC/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/Xylolabs/Llama-3.2-3B-Instruct-QC/shields.json"
+    },
+    {
+      "rank": 855,
+      "model_id": "mxbtv/Burmalda-e2b-1.3.1",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/mxbtv/Burmalda-e2b-1.3.1/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/mxbtv/Burmalda-e2b-1.3.1/shields.json"
+    },
+    {
+      "rank": 856,
+      "model_id": "risk123123/Qwen3.8-27B-Uncensored-GGUF",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/risk123123/Qwen3.8-27B-Uncensored-GGUF/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/risk123123/Qwen3.8-27B-Uncensored-GGUF/shields.json"
+    },
+    {
+      "rank": 857,
+      "model_id": "294-288-pretrain-interaction-3/1B-fixed-v2-law-branches",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/294-288-pretrain-interaction-3/1B-fixed-v2-law-branches/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/294-288-pretrain-interaction-3/1B-fixed-v2-law-branches/shields.json"
+    },
+    {
+      "rank": 858,
+      "model_id": "ytu-ce-cosmos/CulTURLU-Gemma4-E2B",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/ytu-ce-cosmos/CulTURLU-Gemma4-E2B/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/ytu-ce-cosmos/CulTURLU-Gemma4-E2B/shields.json"
+    },
+    {
+      "rank": 859,
+      "model_id": "aidevgen/Kiwi-Qwen4-35B-A3B-1bit-GGUF",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/aidevgen/Kiwi-Qwen4-35B-A3B-1bit-GGUF/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/aidevgen/Kiwi-Qwen4-35B-A3B-1bit-GGUF/shields.json"
+    },
+    {
+      "rank": 860,
+      "model_id": "ytu-ce-cosmos/CulTURLU-Gemma3-1B",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/ytu-ce-cosmos/CulTURLU-Gemma3-1B/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/ytu-ce-cosmos/CulTURLU-Gemma3-1B/shields.json"
+    },
+    {
+      "rank": 861,
+      "model_id": "HostedPower/RadixArk-Qwen4-35B-A3B-NVFP4-EU-Language-Optimized-v4.0",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/HostedPower/RadixArk-Qwen4-35B-A3B-NVFP4-EU-Language-Optimized-v4.0/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/HostedPower/RadixArk-Qwen4-35B-A3B-NVFP4-EU-Language-Optimized-v4.0/shields.json"
+    },
+    {
+      "rank": 862,
+      "model_id": "BRaia-Startup/BRaia-12B-v9",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/BRaia-Startup/BRaia-12B-v9/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/BRaia-Startup/BRaia-12B-v9/shields.json"
+    },
+    {
+      "rank": 863,
+      "model_id": "SadCan/Wasl-0.5B-CPT-U50",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/SadCan/Wasl-0.5B-CPT-U50/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/SadCan/Wasl-0.5B-CPT-U50/shields.json"
+    },
+    {
+      "rank": 864,
+      "model_id": "BartolomeoDiaz/cogcore-0.6b-1440m",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/BartolomeoDiaz/cogcore-0.6b-1440m/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/BartolomeoDiaz/cogcore-0.6b-1440m/shields.json"
+    },
+    {
+      "rank": 865,
+      "model_id": "aidevgen/Mango-Qwen4-35B-A3B-GGUF",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/aidevgen/Mango-Qwen4-35B-A3B-GGUF/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/aidevgen/Mango-Qwen4-35B-A3B-GGUF/shields.json"
+    },
+    {
+      "rank": 866,
+      "model_id": "flintglass/PrismPolars-9B",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/flintglass/PrismPolars-9B/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/flintglass/PrismPolars-9B/shields.json"
+    },
+    {
+      "rank": 867,
+      "model_id": "The-Overfitter/jais-3-7b-dz-cpt",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/The-Overfitter/jais-3-7b-dz-cpt/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/The-Overfitter/jais-3-7b-dz-cpt/shields.json"
+    },
+    {
+      "rank": 868,
       "model_id": "The-Overfitter/jais-3-7b-dz-sft-cpt-merge-body-a035",
       "composite": 16.6,
       "tier": "D",
@@ -20,7 +1025,7 @@
       "shields_url": "https://rankmodel.github.io/badges/The-Overfitter/jais-3-7b-dz-sft-cpt-merge-body-a035/shields.json"
     },
     {
-      "rank": 802,
+      "rank": 869,
       "model_id": "diqueran/salamandra-7b-instruct-2606-abliterated",
       "composite": 16.6,
       "tier": "D",
@@ -35,7 +1040,7 @@
       "shields_url": "https://rankmodel.github.io/badges/diqueran/salamandra-7b-instruct-2606-abliterated/shields.json"
     },
     {
-      "rank": 803,
+      "rank": 870,
       "model_id": "AdrienBrault/DeepSeek-V4.1-Flash-1214-FITQ-3.0bpw",
       "composite": 16.6,
       "tier": "D",
@@ -50,7 +1055,7 @@
       "shields_url": "https://rankmodel.github.io/badges/AdrienBrault/DeepSeek-V4.1-Flash-1214-FITQ-3.0bpw/shields.json"
     },
     {
-      "rank": 804,
+      "rank": 871,
       "model_id": "kondurivarun/qwen2.5-1.5b-react-sft",
       "composite": 16.6,
       "tier": "D",
@@ -65,7 +1070,7 @@
       "shields_url": "https://rankmodel.github.io/badges/kondurivarun/qwen2.5-1.5b-react-sft/shields.json"
     },
     {
-      "rank": 805,
+      "rank": 872,
       "model_id": "zhonglike/ZLAIM-Chat-0.6B-V1-GGUF",
       "composite": 16.6,
       "tier": "D",
@@ -80,7 +1085,7 @@
       "shields_url": "https://rankmodel.github.io/badges/zhonglike/ZLAIM-Chat-0.6B-V1-GGUF/shields.json"
     },
     {
-      "rank": 806,
+      "rank": 873,
       "model_id": "JibayAi/jibay-math-1",
       "composite": 16.6,
       "tier": "D",
@@ -95,52 +1100,172 @@
       "shields_url": "https://rankmodel.github.io/badges/JibayAi/jibay-math-1/shields.json"
     },
     {
-      "rank": 807,
-      "model_id": "hletrd/kanana-2-3b-instruct-Uncensored-NVFP4",
-      "composite": 16.55,
+      "rank": 874,
+      "model_id": "bisectgroup/NovoMolGen_qwen3_157m_smiles_atomwise_1ab7bcab",
+      "composite": 16.6,
       "tier": "D",
       "breakdown": {
         "benchmarks": 0.0,
         "efficiency": 26.89,
-        "community": 2.01,
+        "community": 2.56,
         "recency": 100.0,
         "reproducibility": 0.0
       },
-      "badge_url": "https://rankmodel.github.io/badges/hletrd/kanana-2-3b-instruct-Uncensored-NVFP4/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/hletrd/kanana-2-3b-instruct-Uncensored-NVFP4/shields.json"
+      "badge_url": "https://rankmodel.github.io/badges/bisectgroup/NovoMolGen_qwen3_157m_smiles_atomwise_1ab7bcab/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/bisectgroup/NovoMolGen_qwen3_157m_smiles_atomwise_1ab7bcab/shields.json"
     },
     {
-      "rank": 808,
-      "model_id": "shiqianyan/WebNovel-JEV-35B-NVFP4",
-      "composite": 16.55,
+      "rank": 875,
+      "model_id": "kodaduo/Ollma-8B-Instruct-F16-GGUF",
+      "composite": 16.6,
       "tier": "D",
       "breakdown": {
         "benchmarks": 0.0,
         "efficiency": 26.89,
-        "community": 2.01,
+        "community": 2.56,
         "recency": 100.0,
         "reproducibility": 0.0
       },
-      "badge_url": "https://rankmodel.github.io/badges/shiqianyan/WebNovel-JEV-35B-NVFP4/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/shiqianyan/WebNovel-JEV-35B-NVFP4/shields.json"
+      "badge_url": "https://rankmodel.github.io/badges/kodaduo/Ollma-8B-Instruct-F16-GGUF/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/kodaduo/Ollma-8B-Instruct-F16-GGUF/shields.json"
     },
     {
-      "rank": 809,
-      "model_id": "Atonelia/Qwen4-35B-A3B-Sydney",
-      "composite": 16.55,
+      "rank": 876,
+      "model_id": "bisectgroup/NovoMolGen_qwen3_32m_smiles_atomwise_39b91b03",
+      "composite": 16.6,
       "tier": "D",
       "breakdown": {
         "benchmarks": 0.0,
         "efficiency": 26.89,
-        "community": 2.01,
+        "community": 2.56,
         "recency": 100.0,
         "reproducibility": 0.0
       },
-      "badge_url": "https://rankmodel.github.io/badges/Atonelia/Qwen4-35B-A3B-Sydney/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Atonelia/Qwen4-35B-A3B-Sydney/shields.json"
+      "badge_url": "https://rankmodel.github.io/badges/bisectgroup/NovoMolGen_qwen3_32m_smiles_atomwise_39b91b03/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/bisectgroup/NovoMolGen_qwen3_32m_smiles_atomwise_39b91b03/shields.json"
     },
     {
-      "rank": 810,
+      "rank": 877,
+      "model_id": "summerAIO/minidora2-dpo",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/summerAIO/minidora2-dpo/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/summerAIO/minidora2-dpo/shields.json"
+    },
+    {
+      "rank": 878,
+      "model_id": "gokaygokay/qwen-9b-shader",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/gokaygokay/qwen-9b-shader/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/gokaygokay/qwen-9b-shader/shields.json"
+    },
+    {
+      "rank": 879,
+      "model_id": "dryson/Qwen4-35B-A3B-Mini",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/dryson/Qwen4-35B-A3B-Mini/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/dryson/Qwen4-35B-A3B-Mini/shields.json"
+    },
+    {
+      "rank": 880,
+      "model_id": "glitchedvdb/flowlite-0.5b",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/glitchedvdb/flowlite-0.5b/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/glitchedvdb/flowlite-0.5b/shields.json"
+    },
+    {
+      "rank": 881,
+      "model_id": "Kuantum-ai1/TinyCode2-1B-A0.6B-Python-Base",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/Kuantum-ai1/TinyCode2-1B-A0.6B-Python-Base/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/Kuantum-ai1/TinyCode2-1B-A0.6B-Python-Base/shields.json"
+    },
+    {
+      "rank": 882,
+      "model_id": "ling0907/hello-2b",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/ling0907/hello-2b/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/ling0907/hello-2b/shields.json"
+    },
+    {
+      "rank": 883,
+      "model_id": "aimanhaziq/Qwen4-35B-A3B-PurpleTeam-LoRA",
+      "composite": 16.6,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 26.89,
+        "community": 2.56,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/aimanhaziq/Qwen4-35B-A3B-PurpleTeam-LoRA/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/aimanhaziq/Qwen4-35B-A3B-PurpleTeam-LoRA/shields.json"
+    },
+    {
+      "rank": 884,
+      "model_id": "modal-labs/DeepSeek-V4.1-Flash-1017-open-judges-decensored",
+      "composite": 16.56,
+      "tier": "D",
+      "breakdown": {
+        "benchmarks": 0.0,
+        "efficiency": 21.89,
+        "community": 4.66,
+        "recency": 100.0,
+        "reproducibility": 0.0
+      },
+      "badge_url": "https://rankmodel.github.io/badges/modal-labs/DeepSeek-V4.1-Flash-1017-open-judges-decensored/score.svg",
+      "shields_url": "https://rankmodel.github.io/badges/modal-labs/DeepSeek-V4.1-Flash-1017-open-judges-decensored/shields.json"
+    },
+    {
+      "rank": 885,
       "model_id": "rsu/Dense_750M_ja_instruct",
       "composite": 16.55,
       "tier": "D",
@@ -155,7 +1280,7 @@
       "shields_url": "https://rankmodel.github.io/badges/rsu/Dense_750M_ja_instruct/shields.json"
     },
     {
-      "rank": 811,
+      "rank": 886,
       "model_id": "oneiron-dev/Qwen3.6-35B-A3B-DFlash2-GGUF",
       "composite": 16.55,
       "tier": "D",
@@ -170,7 +1295,7 @@
       "shields_url": "https://rankmodel.github.io/badges/oneiron-dev/Qwen3.6-35B-A3B-DFlash2-GGUF/shields.json"
     },
     {
-      "rank": 812,
+      "rank": 887,
       "model_id": "noMushroom/samrpo-table6_adaptive-samrpo_g0.25_s44",
       "composite": 16.55,
       "tier": "D",
@@ -185,7 +1310,7 @@
       "shields_url": "https://rankmodel.github.io/badges/noMushroom/samrpo-table6_adaptive-samrpo_g0.25_s44/shields.json"
     },
     {
-      "rank": 813,
+      "rank": 888,
       "model_id": "karwin7664/VX-Qwen4-35B-A3B-KO-VTQ-2.2bpw",
       "composite": 16.55,
       "tier": "D",
@@ -200,7 +1325,7 @@
       "shields_url": "https://rankmodel.github.io/badges/karwin7664/VX-Qwen4-35B-A3B-KO-VTQ-2.2bpw/shields.json"
     },
     {
-      "rank": 814,
+      "rank": 889,
       "model_id": "SiddarthAhhh/system15-extract-9b-v4-fp8",
       "composite": 16.55,
       "tier": "D",
@@ -215,7 +1340,7 @@
       "shields_url": "https://rankmodel.github.io/badges/SiddarthAhhh/system15-extract-9b-v4-fp8/shields.json"
     },
     {
-      "rank": 815,
+      "rank": 890,
       "model_id": "SpaceB-Lab/Qwen3.5-4B-DFlash2",
       "composite": 16.55,
       "tier": "D",
@@ -230,7 +1355,7 @@
       "shields_url": "https://rankmodel.github.io/badges/SpaceB-Lab/Qwen3.5-4B-DFlash2/shields.json"
     },
     {
-      "rank": 816,
+      "rank": 891,
       "model_id": "smcs/s1x-r5-fp8-rep12k",
       "composite": 16.55,
       "tier": "D",
@@ -245,7 +1370,7 @@
       "shields_url": "https://rankmodel.github.io/badges/smcs/s1x-r5-fp8-rep12k/shields.json"
     },
     {
-      "rank": 817,
+      "rank": 892,
       "model_id": "gong0907/Qwen4-35B-A3B-StructTrace-LoRA",
       "composite": 16.55,
       "tier": "D",
@@ -260,7 +1385,7 @@
       "shields_url": "https://rankmodel.github.io/badges/gong0907/Qwen4-35B-A3B-StructTrace-LoRA/shields.json"
     },
     {
-      "rank": 818,
+      "rank": 893,
       "model_id": "ElXreno/DS-V4.1-Flash-1017-DFly2-B6",
       "composite": 16.55,
       "tier": "D",
@@ -275,7 +1400,7 @@
       "shields_url": "https://rankmodel.github.io/badges/ElXreno/DS-V4.1-Flash-1017-DFly2-B6/shields.json"
     },
     {
-      "rank": 819,
+      "rank": 894,
       "model_id": "flintglass/Gemma-4-26B-A4B-PrismRegex",
       "composite": 16.55,
       "tier": "D",
@@ -290,7 +1415,7 @@
       "shields_url": "https://rankmodel.github.io/badges/flintglass/Gemma-4-26B-A4B-PrismRegex/shields.json"
     },
     {
-      "rank": 820,
+      "rank": 895,
       "model_id": "ThakiCloud/Thaki-Paxis-Stop-27B-SFT-v0.1",
       "composite": 16.55,
       "tier": "D",
@@ -305,7 +1430,7 @@
       "shields_url": "https://rankmodel.github.io/badges/ThakiCloud/Thaki-Paxis-Stop-27B-SFT-v0.1/shields.json"
     },
     {
-      "rank": 821,
+      "rank": 896,
       "model_id": "etuka/dumbai-135M-Base",
       "composite": 16.55,
       "tier": "D",
@@ -320,7 +1445,7 @@
       "shields_url": "https://rankmodel.github.io/badges/etuka/dumbai-135M-Base/shields.json"
     },
     {
-      "rank": 822,
+      "rank": 897,
       "model_id": "exploitnet/Swift-Qwen4-35B-A3B-Heretic-W4A16-AR-MTP1207",
       "composite": 16.55,
       "tier": "D",
@@ -335,7 +1460,7 @@
       "shields_url": "https://rankmodel.github.io/badges/exploitnet/Swift-Qwen4-35B-A3B-Heretic-W4A16-AR-MTP1207/shields.json"
     },
     {
-      "rank": 823,
+      "rank": 898,
       "model_id": "ishikaa/acquisition_student_AS_deita_combine_OH_MP_N_new_qwen4b_R1R2R3_5000",
       "composite": 16.55,
       "tier": "D",
@@ -350,7 +1475,7 @@
       "shields_url": "https://rankmodel.github.io/badges/ishikaa/acquisition_student_AS_deita_combine_OH_MP_N_new_qwen4b_R1R2R3_5000/shields.json"
     },
     {
-      "rank": 824,
+      "rank": 899,
       "model_id": "kshitijaa/nemotron-3.5-lightning-cot-grpo",
       "composite": 16.55,
       "tier": "D",
@@ -365,7 +1490,7 @@
       "shields_url": "https://rankmodel.github.io/badges/kshitijaa/nemotron-3.5-lightning-cot-grpo/shields.json"
     },
     {
-      "rank": 825,
+      "rank": 900,
       "model_id": "karwin7664/VX-P6-Uncensored-VTQ-4.5bpw",
       "composite": 16.55,
       "tier": "D",
@@ -378,1131 +1503,6 @@
       },
       "badge_url": "https://rankmodel.github.io/badges/karwin7664/VX-P6-Uncensored-VTQ-4.5bpw/score.svg",
       "shields_url": "https://rankmodel.github.io/badges/karwin7664/VX-P6-Uncensored-VTQ-4.5bpw/shields.json"
-    },
-    {
-      "rank": 826,
-      "model_id": "SWAG456/Huihui-Qwen4-35B-A3B-abliterated-Basalt",
-      "composite": 16.55,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 2.01,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/SWAG456/Huihui-Qwen4-35B-A3B-abliterated-Basalt/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/SWAG456/Huihui-Qwen4-35B-A3B-abliterated-Basalt/shields.json"
-    },
-    {
-      "rank": 827,
-      "model_id": "rui232/openskydive-omni-3b-compact-v2-lora",
-      "composite": 16.55,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 2.01,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/rui232/openskydive-omni-3b-compact-v2-lora/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/rui232/openskydive-omni-3b-compact-v2-lora/shields.json"
-    },
-    {
-      "rank": 828,
-      "model_id": "baseloop/voxxloop-qwen3.5-4b-mlx-4bit",
-      "composite": 16.55,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 2.01,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/baseloop/voxxloop-qwen3.5-4b-mlx-4bit/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/baseloop/voxxloop-qwen3.5-4b-mlx-4bit/shields.json"
-    },
-    {
-      "rank": 829,
-      "model_id": "flintglass/PrismPolars-4B",
-      "composite": 16.55,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 2.01,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/flintglass/PrismPolars-4B/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/flintglass/PrismPolars-4B/shields.json"
-    },
-    {
-      "rank": 830,
-      "model_id": "ddalcu/DeepSeek-V4.1-Flash-1214-MLX-Serve-Lossless",
-      "composite": 16.35,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 21.89,
-        "community": 2.56,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/ddalcu/DeepSeek-V4.1-Flash-1214-MLX-Serve-Lossless/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/ddalcu/DeepSeek-V4.1-Flash-1214-MLX-Serve-Lossless/shields.json"
-    },
-    {
-      "rank": 831,
-      "model_id": "gizai/DeepSeek-V4.1-Flash-1214-GizStack",
-      "composite": 16.35,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 21.89,
-        "community": 2.56,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/gizai/DeepSeek-V4.1-Flash-1214-GizStack/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/gizai/DeepSeek-V4.1-Flash-1214-GizStack/shields.json"
-    },
-    {
-      "rank": 832,
-      "model_id": "Xall-AI/XaLLbi-NaM-73B-GGUF",
-      "composite": 16.35,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 21.89,
-        "community": 2.56,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Xall-AI/XaLLbi-NaM-73B-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Xall-AI/XaLLbi-NaM-73B-GGUF/shields.json"
-    },
-    {
-      "rank": 833,
-      "model_id": "baa-ai/DeepSeek-V4.1-Flash-1214-RAM-offload-153GB-Uncensored-MLX",
-      "composite": 16.35,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 21.89,
-        "community": 2.56,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/baa-ai/DeepSeek-V4.1-Flash-1214-RAM-offload-153GB-Uncensored-MLX/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/baa-ai/DeepSeek-V4.1-Flash-1214-RAM-offload-153GB-Uncensored-MLX/shields.json"
-    },
-    {
-      "rank": 834,
-      "model_id": "mgazar/gemma-4-E4B-it-text-4bit-mlx",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/mgazar/gemma-4-E4B-it-text-4bit-mlx/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/mgazar/gemma-4-E4B-it-text-4bit-mlx/shields.json"
-    },
-    {
-      "rank": 835,
-      "model_id": "ai-engineer-kavit/My-Assiatant",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/ai-engineer-kavit/My-Assiatant/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/ai-engineer-kavit/My-Assiatant/shields.json"
-    },
-    {
-      "rank": 836,
-      "model_id": "sastry182003/mistral7b-cyber-auth-v27-champion",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/sastry182003/mistral7b-cyber-auth-v27-champion/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/sastry182003/mistral7b-cyber-auth-v27-champion/shields.json"
-    },
-    {
-      "rank": 837,
-      "model_id": "shoumenchougou/RWKV7-G1n-1.5B-20261212-FLA",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/shoumenchougou/RWKV7-G1n-1.5B-20261212-FLA/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/shoumenchougou/RWKV7-G1n-1.5B-20261212-FLA/shields.json"
-    },
-    {
-      "rank": 838,
-      "model_id": "KMC15/LMF3-1.7B-Coding-UltraTerminal",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/KMC15/LMF3-1.7B-Coding-UltraTerminal/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/KMC15/LMF3-1.7B-Coding-UltraTerminal/shields.json"
-    },
-    {
-      "rank": 839,
-      "model_id": "sinanelms/Qwen3-14B-Turkish-Legal-QA-v1-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/sinanelms/Qwen3-14B-Turkish-Legal-QA-v1-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/sinanelms/Qwen3-14B-Turkish-Legal-QA-v1-GGUF/shields.json"
-    },
-    {
-      "rank": 840,
-      "model_id": "yuriibobas/mamaylm-gemma-3-4b-uk-math5-synth-lora",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/yuriibobas/mamaylm-gemma-3-4b-uk-math5-synth-lora/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/yuriibobas/mamaylm-gemma-3-4b-uk-math5-synth-lora/shields.json"
-    },
-    {
-      "rank": 841,
-      "model_id": "mawbbot/mawbt-qwen05b-bugfeature",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/mawbbot/mawbt-qwen05b-bugfeature/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/mawbbot/mawbt-qwen05b-bugfeature/shields.json"
-    },
-    {
-      "rank": 842,
-      "model_id": "sinanelms/Qwen3-14B-Turkish-Legal-QA-v1",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/sinanelms/Qwen3-14B-Turkish-Legal-QA-v1/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/sinanelms/Qwen3-14B-Turkish-Legal-QA-v1/shields.json"
-    },
-    {
-      "rank": 843,
-      "model_id": "zaakirio/Lythri-Gala-7B-Uncensored-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/zaakirio/Lythri-Gala-7B-Uncensored-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/zaakirio/Lythri-Gala-7B-Uncensored-GGUF/shields.json"
-    },
-    {
-      "rank": 844,
-      "model_id": "zaakirio/Lythri-Gala-7B-Uncensored",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/zaakirio/Lythri-Gala-7B-Uncensored/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/zaakirio/Lythri-Gala-7B-Uncensored/shields.json"
-    },
-    {
-      "rank": 845,
-      "model_id": "changh95/Qwen4-35B-A3B-ablierated-p150",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/changh95/Qwen4-35B-A3B-ablierated-p150/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/changh95/Qwen4-35B-A3B-ablierated-p150/shields.json"
-    },
-    {
-      "rank": 846,
-      "model_id": "Animateus/gemma-4-E2B-pl-cs-en-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-pl-cs-en-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-pl-cs-en-GGUF/shields.json"
-    },
-    {
-      "rank": 847,
-      "model_id": "Animateus/gemma-4-E2B-en-de-fr-es-it-pt-nl-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-en-de-fr-es-it-pt-nl-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-en-de-fr-es-it-pt-nl-GGUF/shields.json"
-    },
-    {
-      "rank": 848,
-      "model_id": "NolanCC/arduino-maker-qwen3-4b",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/NolanCC/arduino-maker-qwen3-4b/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/NolanCC/arduino-maker-qwen3-4b/shields.json"
-    },
-    {
-      "rank": 849,
-      "model_id": "Animateus/gemma-4-E2B-nl-fr-en-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-nl-fr-en-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-nl-fr-en-GGUF/shields.json"
-    },
-    {
-      "rank": 850,
-      "model_id": "janghaneul/Qwen4-35B-A3B-MACaQ-R-EXL3",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/janghaneul/Qwen4-35B-A3B-MACaQ-R-EXL3/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/janghaneul/Qwen4-35B-A3B-MACaQ-R-EXL3/shields.json"
-    },
-    {
-      "rank": 851,
-      "model_id": "Animateus/gemma-4-E2B-de-fr-it-en-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-de-fr-it-en-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-de-fr-it-en-GGUF/shields.json"
-    },
-    {
-      "rank": 852,
-      "model_id": "Animateus/gemma-4-E2B-es-pt-en-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-es-pt-en-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-es-pt-en-GGUF/shields.json"
-    },
-    {
-      "rank": 853,
-      "model_id": "TaryXu/Spark-X2.6-4B",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/TaryXu/Spark-X2.6-4B/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/TaryXu/Spark-X2.6-4B/shields.json"
-    },
-    {
-      "rank": 854,
-      "model_id": "myxy/llm-jp-4.1-8b-thinking-logkv",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/myxy/llm-jp-4.1-8b-thinking-logkv/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/myxy/llm-jp-4.1-8b-thinking-logkv/shields.json"
-    },
-    {
-      "rank": 855,
-      "model_id": "lvl12tensorboi/Mistral-7B-Instruct-v0.3-FP8-W8A16",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/lvl12tensorboi/Mistral-7B-Instruct-v0.3-FP8-W8A16/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/lvl12tensorboi/Mistral-7B-Instruct-v0.3-FP8-W8A16/shields.json"
-    },
-    {
-      "rank": 856,
-      "model_id": "Animateus/gemma-4-E2B-sv-da-nb-en-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-sv-da-nb-en-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-sv-da-nb-en-GGUF/shields.json"
-    },
-    {
-      "rank": 857,
-      "model_id": "Animateus/gemma-4-E2B-zh-en-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-zh-en-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-zh-en-GGUF/shields.json"
-    },
-    {
-      "rank": 858,
-      "model_id": "Animateus/gemma-4-E2B-vi-en-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-vi-en-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-vi-en-GGUF/shields.json"
-    },
-    {
-      "rank": 859,
-      "model_id": "Animateus/gemma-4-E2B-ru-en-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-ru-en-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-ru-en-GGUF/shields.json"
-    },
-    {
-      "rank": 860,
-      "model_id": "Animateus/gemma-4-E2B-tr-en-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-tr-en-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-tr-en-GGUF/shields.json"
-    },
-    {
-      "rank": 861,
-      "model_id": "Animateus/gemma-4-E2B-hu-en-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-hu-en-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-hu-en-GGUF/shields.json"
-    },
-    {
-      "rank": 862,
-      "model_id": "Animateus/gemma-4-E2B-nb-en-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-nb-en-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-nb-en-GGUF/shields.json"
-    },
-    {
-      "rank": 863,
-      "model_id": "zwfiles/tinychaucer-assistant-1.5b",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/zwfiles/tinychaucer-assistant-1.5b/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/zwfiles/tinychaucer-assistant-1.5b/shields.json"
-    },
-    {
-      "rank": 864,
-      "model_id": "Animateus/gemma-4-E2B-da-en-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-da-en-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-da-en-GGUF/shields.json"
-    },
-    {
-      "rank": 865,
-      "model_id": "Animateus/gemma-4-E2B-sv-en-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-sv-en-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-sv-en-GGUF/shields.json"
-    },
-    {
-      "rank": 866,
-      "model_id": "harlanb/pubmed-raft-qwen3-4b-v5",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/harlanb/pubmed-raft-qwen3-4b-v5/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/harlanb/pubmed-raft-qwen3-4b-v5/shields.json"
-    },
-    {
-      "rank": 867,
-      "model_id": "AlexDopico/mtgforge-gpt2-cards-en",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/AlexDopico/mtgforge-gpt2-cards-en/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/AlexDopico/mtgforge-gpt2-cards-en/shields.json"
-    },
-    {
-      "rank": 868,
-      "model_id": "Animateus/gemma-4-E2B-cs-en-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-cs-en-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-cs-en-GGUF/shields.json"
-    },
-    {
-      "rank": 869,
-      "model_id": "Animateus/gemma-4-E2B-nl-en-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-nl-en-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-nl-en-GGUF/shields.json"
-    },
-    {
-      "rank": 870,
-      "model_id": "Animateus/gemma-4-E2B-pt-en-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-pt-en-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-pt-en-GGUF/shields.json"
-    },
-    {
-      "rank": 871,
-      "model_id": "Animateus/gemma-4-E2B-it-en-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-it-en-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-it-en-GGUF/shields.json"
-    },
-    {
-      "rank": 872,
-      "model_id": "Xall-AI/XaLLmi-HoM-9B-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Xall-AI/XaLLmi-HoM-9B-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Xall-AI/XaLLmi-HoM-9B-GGUF/shields.json"
-    },
-    {
-      "rank": 873,
-      "model_id": "ManyaKh-10/qwen2.5-1.5b-countdown-grpo-lora",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/ManyaKh-10/qwen2.5-1.5b-countdown-grpo-lora/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/ManyaKh-10/qwen2.5-1.5b-countdown-grpo-lora/shields.json"
-    },
-    {
-      "rank": 874,
-      "model_id": "Mostafa-789/customer-support-qwen3-4b-lora",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Mostafa-789/customer-support-qwen3-4b-lora/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Mostafa-789/customer-support-qwen3-4b-lora/shields.json"
-    },
-    {
-      "rank": 875,
-      "model_id": "Animateus/gemma-4-E2B-fr-en-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-fr-en-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-fr-en-GGUF/shields.json"
-    },
-    {
-      "rank": 876,
-      "model_id": "Animateus/gemma-4-E2B-es-en-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-es-en-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-es-en-GGUF/shields.json"
-    },
-    {
-      "rank": 877,
-      "model_id": "Animateus/gemma-4-E2B-de-en-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-de-en-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-de-en-GGUF/shields.json"
-    },
-    {
-      "rank": 878,
-      "model_id": "duydotpy/qwen3_5_4B_Lora_for_classcification_comments",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/duydotpy/qwen3_5_4B_Lora_for_classcification_comments/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/duydotpy/qwen3_5_4B_Lora_for_classcification_comments/shields.json"
-    },
-    {
-      "rank": 879,
-      "model_id": "Animateus/gemma-4-E2B-zh-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-zh-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-zh-GGUF/shields.json"
-    },
-    {
-      "rank": 880,
-      "model_id": "Animateus/gemma-4-E2B-vi-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-vi-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-vi-GGUF/shields.json"
-    },
-    {
-      "rank": 881,
-      "model_id": "Animateus/gemma-4-E2B-ru-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-ru-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-ru-GGUF/shields.json"
-    },
-    {
-      "rank": 882,
-      "model_id": "Animateus/gemma-4-E2B-tr-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-tr-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-tr-GGUF/shields.json"
-    },
-    {
-      "rank": 883,
-      "model_id": "Animateus/gemma-4-E2B-hu-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-hu-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-hu-GGUF/shields.json"
-    },
-    {
-      "rank": 884,
-      "model_id": "bounegab/qwen2.5-coder-0.5b-grpo-mbpp",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/bounegab/qwen2.5-coder-0.5b-grpo-mbpp/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/bounegab/qwen2.5-coder-0.5b-grpo-mbpp/shields.json"
-    },
-    {
-      "rank": 885,
-      "model_id": "Animateus/gemma-4-E2B-nb-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-nb-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-nb-GGUF/shields.json"
-    },
-    {
-      "rank": 886,
-      "model_id": "sumit961103/qwen3-0.6b-gst-invoice-extraction-lora",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/sumit961103/qwen3-0.6b-gst-invoice-extraction-lora/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/sumit961103/qwen3-0.6b-gst-invoice-extraction-lora/shields.json"
-    },
-    {
-      "rank": 887,
-      "model_id": "Animateus/gemma-4-E2B-da-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-da-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-da-GGUF/shields.json"
-    },
-    {
-      "rank": 888,
-      "model_id": "SeniorGrandMaster/Llama-3.1-8B-Lexi-Uncensored-V2-Heretic-Q8_0-Basalt",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/SeniorGrandMaster/Llama-3.1-8B-Lexi-Uncensored-V2-Heretic-Q8_0-Basalt/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/SeniorGrandMaster/Llama-3.1-8B-Lexi-Uncensored-V2-Heretic-Q8_0-Basalt/shields.json"
-    },
-    {
-      "rank": 889,
-      "model_id": "Mariia-Hamaniuk/MamayLM-4B-uk-math-pot-lora",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Mariia-Hamaniuk/MamayLM-4B-uk-math-pot-lora/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Mariia-Hamaniuk/MamayLM-4B-uk-math-pot-lora/shields.json"
-    },
-    {
-      "rank": 890,
-      "model_id": "Animateus/gemma-4-E2B-sv-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-sv-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-sv-GGUF/shields.json"
-    },
-    {
-      "rank": 891,
-      "model_id": "Animateus/gemma-4-E2B-cs-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-cs-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-cs-GGUF/shields.json"
-    },
-    {
-      "rank": 892,
-      "model_id": "Animateus/gemma-4-E2B-nl-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-nl-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-nl-GGUF/shields.json"
-    },
-    {
-      "rank": 893,
-      "model_id": "Animateus/gemma-4-E2B-pt-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-pt-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-pt-GGUF/shields.json"
-    },
-    {
-      "rank": 894,
-      "model_id": "Animateus/gemma-4-E2B-it-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-it-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-it-GGUF/shields.json"
-    },
-    {
-      "rank": 895,
-      "model_id": "Animateus/gemma-4-E2B-fr-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-fr-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-fr-GGUF/shields.json"
-    },
-    {
-      "rank": 896,
-      "model_id": "duydotpy/qwen3_5_4B_Qlora_for_classcification_comments",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/duydotpy/qwen3_5_4B_Qlora_for_classcification_comments/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/duydotpy/qwen3_5_4B_Qlora_for_classcification_comments/shields.json"
-    },
-    {
-      "rank": 897,
-      "model_id": "garkling/MamayLM-4B-uk-math-pot-lora",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/garkling/MamayLM-4B-uk-math-pot-lora/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/garkling/MamayLM-4B-uk-math-pot-lora/shields.json"
-    },
-    {
-      "rank": 898,
-      "model_id": "Animateus/gemma-4-E2B-es-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-es-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-es-GGUF/shields.json"
-    },
-    {
-      "rank": 899,
-      "model_id": "geobotPY/gpt-oss-20b-backdoor-reader",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/geobotPY/gpt-oss-20b-backdoor-reader/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/geobotPY/gpt-oss-20b-backdoor-reader/shields.json"
-    },
-    {
-      "rank": 900,
-      "model_id": "Animateus/gemma-4-E2B-de-GGUF",
-      "composite": 16.34,
-      "tier": "D",
-      "breakdown": {
-        "benchmarks": 0.0,
-        "efficiency": 26.89,
-        "community": 0.0,
-        "recency": 100.0,
-        "reproducibility": 0.0
-      },
-      "badge_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-de-GGUF/score.svg",
-      "shields_url": "https://rankmodel.github.io/badges/Animateus/gemma-4-E2B-de-GGUF/shields.json"
     }
   ]
 }
