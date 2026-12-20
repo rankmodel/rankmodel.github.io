@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T09:01:36.516285Z",
-  "date": "December 19, 2026",
+  "generated_at": "2026-12-20T09:06:51.619233Z",
+  "date": "December 20, 2026",
   "top10": [
     {
       "rank": 1,
@@ -10,69 +10,60 @@
     },
     {
       "rank": 2,
+      "model_id": "OSMIA/OSM-IA-Nanbeige4.3-3B-Uncensored-MLX-4bit",
+      "composite": 71.96,
+      "tier": "B"
+    },
+    {
+      "rank": 3,
+      "model_id": "ITLL/LFM3-1.7B",
+      "composite": 64.03,
+      "tier": "C"
+    },
+    {
+      "rank": 4,
       "model_id": "Magma-Studios/VERO-Mini-V4-Expanded",
       "composite": 63.74,
       "tier": "C"
     },
     {
-      "rank": 3,
+      "rank": 5,
       "model_id": "Magma-Studios/VERO-Coder-V2",
       "composite": 62.48,
       "tier": "C"
     },
     {
-      "rank": 4,
-      "model_id": "LoyalAI/loyal-6gb",
-      "composite": 21.52,
-      "tier": "D"
-    },
-    {
-      "rank": 5,
-      "model_id": "reactive-security/qwen4-reactive-redteam",
-      "composite": 19.33,
-      "tier": "D"
-    },
-    {
       "rank": 6,
-      "model_id": "shafire/SpectraMind-Q",
-      "composite": 19.33,
+      "model_id": "ITLL/LFM2.5-1.2B-Thinking",
+      "composite": 56.33,
       "tier": "D"
     },
     {
       "rank": 7,
-      "model_id": "liruilong/deepseek-v41-flash-1017-orinfer-a2-w4a8",
-      "composite": 18.78,
+      "model_id": "Akahsizrr/voltron-1.4-mini-GGUF",
+      "composite": 18.39,
       "tier": "D"
     },
     {
       "rank": 8,
-      "model_id": "ghoncha/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "composite": 18.77,
+      "model_id": "Kujirachan/Loyal-6GB-CHiPS-Abliterated-GGUF",
+      "composite": 18.09,
       "tier": "D"
     },
     {
       "rank": 9,
-      "model_id": "ChrisR05/t4-projector-alignment-v4",
-      "composite": 18.7,
+      "model_id": "0xSero/NemoChonk-Flash-422B-A24B-Preview-Obliterated",
+      "composite": 18.01,
       "tier": "D"
     },
     {
       "rank": 10,
-      "model_id": "opirs/Margaux-Guardian-0.1.2-GGUF",
-      "composite": 18.67,
+      "model_id": "mwashington4/wren-small-lora-gguf",
+      "composite": 17.91,
       "tier": "D"
     }
   ],
-  "trending": [
-    {
-      "model_id": "LoyalAI/loyal-6gb",
-      "composite": 21.52,
-      "tier": "D",
-      "trend_score": 64.1,
-      "reason": "100/100 freshness",
-      "rank": 4
-    }
-  ],
-  "efficiency_king": "Magma-Studios/VERO-Mini-V4-Expanded",
+  "trending": [],
+  "efficiency_king": "ITLL/LFM2.5-1.2B-Thinking",
   "newcomer": "Magma-Studios/VERO-Mini-V5"
 }

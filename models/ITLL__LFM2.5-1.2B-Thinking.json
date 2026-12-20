@@ -1,0 +1,87 @@
+{
+  "model_id": "ITLL/LFM2.5-1.2B-Thinking",
+  "composite": 56.33,
+  "rank_percentile": null,
+  "extended": {
+    "context_window": 0,
+    "vram_tier": 100,
+    "license_score": 0,
+    "finetune_friendly": 30,
+    "multilingual": 20,
+    "safety_score": 40,
+    "update_velocity": 20,
+    "inference_coverage": 10,
+    "community_momentum": 40,
+    "hub_completeness": 0
+  },
+  "extended_composite": 26.0,
+  "breakdown": {
+    "benchmarks": 52.12,
+    "efficiency": 96.93,
+    "community": 0.0,
+    "recency": 100.0,
+    "reproducibility": 30.0
+  },
+  "tier": "D",
+  "computed_at": "2026-12-20T09:02:16.906114",
+  "details": {
+    "benchmark_details": {
+      "score": 52.124,
+      "benchmarks_found": [
+        "gpqa",
+        "gsm8k",
+        "mmlu-pro"
+      ],
+      "benchmarks_missing": [
+        "hle",
+        "humaneval",
+        "bbh",
+        "ifeval",
+        "musr",
+        "math",
+        "arc",
+        "hellaswag",
+        "truthfulqa",
+        "winogrande"
+      ],
+      "details": {
+        "gpqa": 37.86,
+        "gsm8k": 85.6,
+        "mmlu-pro": 49.65
+      }
+    },
+    "diversity_details": {
+      "count": 3,
+      "datasets": [
+        "mmlu-pro",
+        "gsm8k",
+        "gpqa"
+      ],
+      "diversity_bonus": 10.0
+    },
+    "freshness_label": "Just Released"
+  },
+  "confidence": "low",
+  "coverage": {
+    "total_benchmarks": 13,
+    "found_benchmarks": 3,
+    "missing_benchmarks": [
+      "hle",
+      "humaneval",
+      "bbh",
+      "ifeval",
+      "musr",
+      "math",
+      "arc",
+      "hellaswag",
+      "truthfulqa",
+      "winogrande"
+    ],
+    "coverage_percent": 23.1,
+    "confidence": "low"
+  },
+  "rank": 6,
+  "badge_url": "https://rankmodel.github.io/badges/ITLL/LFM2.5-1.2B-Thinking/score.svg",
+  "shields_url": "https://rankmodel.github.io/badges/ITLL/LFM2.5-1.2B-Thinking/shields.json",
+  "dna_url": "https://rankmodel.github.io/dna/ITLL/LFM2.5-1.2B-Thinking.svg"
+}
